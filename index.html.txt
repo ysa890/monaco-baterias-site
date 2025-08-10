@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Mônaco Baterias - Entrega em Grande Vitória</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0; padding: 0;
+      background-color: #121212;
+      color: #f1f1f1;
+      text-align: center;
+    }
+    header {
+      background-color: #000000;
+      padding: 20px;
+    }
+    header img {
+      max-width: 200px;
+      height: auto;
+    }
+    h1 {
+      color: #e30613;
+      margin: 10px 0 5px;
+      font-size: 2.4em;
+      text-shadow: 1px 1px 2px #000;
+    }
+    p.subtitle {
+      font-size: 1.1em;
+      margin: 0 0 20px;
+      color: #ccc;
+    }
+    section.contatos {
+      margin: 30px auto;
+      max-width: 400px;
+    }
+    a.whatsapp, a.instagram {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      background-color: #25d366;
+      color: white;
+      padding: 12px 20px;
+      margin: 15px auto;
+      max-width: 300px;
+      border-radius: 30px;
+      text-decoration: none;
+      font-weight: bold;
+      font-size: 1.1em;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+      transition: background-color 0.3s ease;
+    }
+    a.whatsapp:hover {
+      background-color: #128c43;
+    }
+    a.instagram {
+      background-color: #e4405f;
+    }
+    a.instagram:hover {
+      background-color: #b72e45;
+    }
+    a.whatsapp svg, a.instagram svg {
+      width: 24px;
+      height: 24px;
+      fill: white;
+    }
+    footer {
+      margin-top: 50px;
+      padding: 15px 10px;
+      background-color: #000000;
+      color: #555;
+      font-size: 0.9em;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <img src="monaco-logo.jpeg" alt="Logo Mônaco Baterias" />
+    <h1>Mônaco Baterias</h1>
+    <p class="subtitle">Entrega em toda Grande Vitória - Espírito Santo</p>
+  </header>
+
+  <section class="contatos">
+    <a class="whatsapp" href="https://wa.me/5527998557475" target="_blank" rel="noopener">
+      <svg viewBox="0 0 24 24"><path d="M20.52 3.48a11.79 11.79 0 0 0-16.68 16.68L3 21l1.8-5.24A11.8 11.8 0 0 0 20.52 3.48zm-8.51 15.3c-1.96 0-3.76-.67-5.18-1.79l-.37-.25-3.08.8.82-3.02-.24-.37A8.17 8.17 0 0 1 4.5 9.9c0-4.54 3.68-8.22 8.22-8.22 4.53 0 8.21 3.68 8.21 8.22a8.18 8.18 0 0 1-8.22 8.22zm3.47-4.62c-.19-.1-1.12-.55-1.29-.61-.17-.06-.3-.1-.43.1s-.49.61-.6.74c-.11.12-.22.14-.41.05-.19-.1-.8-.3-1.52-.94-.56-.5-.94-1.12-1.05-1.31-.11-.19-.01-.29.08-.39.08-.08.19-.21.29-.32.1-.11.14-.19.19-.31.05-.12.02-.23-.01-.32-.03-.1-.43-1.03-.59-1.4-.15-.37-.31-.32-.43-.33-.11 0-.24 0-.37 0-.12 0-.32.05-.49.23-.17.19-.66.65-.66 1.59s.68 1.85.77 1.98c.1.12 1.32 2.04 3.2 2.86.45.19.8.3 1.07.38.45.14.86.12 1.18.07.36-.06 1.12-.46 1.28-.9.15-.45.15-.83.11-.91-.04-.08-.17-.13-.36-.23z"/></svg>
+      (27) 99855-7475
+    </a>
+    <a class="whatsapp" href="https://wa.me/5527995159544" target="_blank" rel="noopener">
+      <svg viewBox="0 0 24 24"><path d="M20.52 3.48a11.79 11.79 0 0 0-16.68 16.68L3 21l1.8-5.24A11.8 11.8 0 0 0 20.52 3.48zm-8.51 15.3c-1.96 0-3.76-.67-5.18-1.79l-.37-.25-3.08.8.82-3.02-.24-.37A8.17 8.17 0 0 1 4.5 9.9c0-4.54 3.68-8.22 8.22-8.22 4.53 0 8.21 3.68 8.21 8.22a8.18 8.18 0 0 1-8.22 8.22zm3.47-4.62c-.19-.1-1.12-.55-1.29-.61-.17-.06-.3-.1-.43.1s-.49.61-.6.74c-.11.12-.22.14-.41.05-.19-.1-.8-.3-1.52-.94-.56-.5-.94-1.12-1.05-1.31-.11-.19-.01-.29.08-.39.08-.08.19-.21.29-.32.1-.11.14-.19.19-.31.05-.12.02-.23-.01-.32-.03-.1-.43-1.03-.59-1.4-.15-.37-.31-.32-.43-.33-.11 0-.24 0-.37 0-.12 0-.32.05-.49.23-.17.19-.66.65-.66 1.59s.68 1.85.77 1.98c.1.12 1.32 2.04 3.2 2.86.45.19.8.3 1.07.38.45.14.86.12 1.18.07.36-.06 1.12-.46 1.28-.9.15-.45.15-.83.11-.91-.04-.08-.17-.13-.36-.23z"/></svg>
+      (27) 99515-9544
+    </a>
+
+    <a class="instagram" href="https://www.instagram.com/monacobaterias" target="_blank" rel="noopener">
+      <svg viewBox="0 0 24 24" >
+        <path d="M7.75 2C5.679 2 4 3.68 4 5.75v12.5C4 20.321 5.679 22 7.75 22h8.5c2.071 0 3.75-1.679 3.75-3.75V5.75C20 3.68 18.321 2 16.25 2h-8.5zM12 7a5 5 0 1 1 0 10 5 5 0 0 1 0-10zm6.5-1.75a1.25 1.25 0 1 1-2.5 0 1.25 1.25 0 0 1 2.5 0z"/>
+      </svg>
+      Instagram
+    </a>
+  </section>
+
+  <footer>
+    &copy; 2025 Mônaco Baterias - Todos os direitos reservados
+  </footer>
+
+</body>
+</html>
